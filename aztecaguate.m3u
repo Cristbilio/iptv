@@ -1,10 +1,11 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="TvAztecaGuate" tvg-name="TvAzteca Guate" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/Azteca_Guate_2017.png" group-title="GUATEMALA",TvAzteca Guate 1
+#EXTINF:-1 tvg-id="TvAztecaGuate" tvg-name="TvAzteca Guate" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/Azteca_Guate_2017.png" group-title="GUATEMALA",TvAzteca Guate
 http://154.12.110.211:9000/play/a06j/index.m3u8
-#EXTINF:-1 tvg-id="TvAztecaGuate" tvg-name="TvAzteca Guate" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/Azteca_Guate_2017.png" group-title="GUATEMALA",TvAzteca Guate 2
+#EXTINF:-1 tvg-id="TvAztecaGuate" tvg-name="TvAzteca Guate" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/Azteca_Guate_2017.png" group-title="GUATEMALA",TvAzteca Guate
 http://167.250.223.26:9998/play/a02s/index.m3u8
-#EXTINF:-1 tvg-id="TvAztecaGuate" tvg-name="TvAzteca Guate" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/Azteca_Guate_2017.png" group-title="GUATEMALA",TvAzteca Guate 3
+#EXTINF:-1 tvg-id="TvAztecaGuate" tvg-name="TvAzteca Guate" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/Azteca_Guate_2017.png" group-title="GUATEMALA",TvAzteca Guate
 http://45.5.118.139:8000/play/a0h3/index.m3u8
-#EXTINF:-1 tvg-id="TvAztecaGuate" tvg-name="TvAzteca Guate" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/Azteca_Guate_2017.png" group-title="GUATEMALA",TvAzteca Guate 4
+#EXTINF:-1 tvg-id="TvAztecaGuate" tvg-name="TvAzteca Guate" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/Azteca_Guate_2017.png" group-title="GUATEMALA",TvAzteca Guate
 http://38.95.86.246:61400/play/a03c/index.m3u8
-#EXTINF:-1 tvg-id="TvAztecaGuate" tvg-name="TvAzteca Guate" tvg-logo="https://upload.wikimedia.org/wikip
+#EXTINF:-1 tvg-id="TvAztecaGuate" tvg-name="TvAzteca Guate" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/Azteca_Guate_2017.png" group-title="GUATEMALA",TvAzteca Guate
+http://181.119.210.234:4000/play/a040/index.m3u8
