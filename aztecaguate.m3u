@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="TvAztecaGuate" tvg-name="TvAzteca Guate" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/Azteca_Guate_2017.png" group-title="GUATEMALA",TvAzteca Guate
+#EXTINF:-1 tvg-id="TvAztecaGuate" tvg-name="TvAzteca Guate" group-title="GUATEMALA",TvAzteca Guate
 http://154.12.110.211:9000/play/a06j/index.m3u8
-#EXTINF:-1 tvg-id="VeaCanal" tvg-name="VEA canal" tvg-logo="https://veacanal.tv/sitio/wp-content/uploads/2017/05/logoveacanal.png" group-title="GUATEMALA",VEA canal
+#EXTINF:-1 tvg-id="VeaCanal" tvg-name="VEA canal" group-title="GUATEMALA",VEA canal
 http://181.78.106.127:5000/play/ca090/index.m3u8
